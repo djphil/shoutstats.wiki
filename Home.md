@@ -1,7 +1,7 @@
 <h1>Shoutcast Multi Server Statistics v0.1</h1>
 Welcome to the Shoutcast Multi Server Statistics wiki!
 <h2>Demo</h2>
-![Shoutcast Multi Server Statistics v0.1](https://raw.githubusercontent.com/djphil/shoutstats/master/img/shoutstats-screenshot.jpg)
+![Shoutcast Multi Server Statistics v0.1](https://github.com/djphil/shoutstats/blob/master/img/shoutstats-screenshot.jpg?raw=true)
 <h2>Features</h2>
 * Compatible with Shoutcast V1 and V2<br />
 
