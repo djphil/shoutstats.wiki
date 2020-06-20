@@ -1,4 +1,4 @@
-<h1>Shoutcast Multi Server Statistics v0.1</h1>
+<h1>Shoutcast Multi Server Statistics v0.2</h1>
 Welcome to the Shoutcast Multi Server Statistics wiki!
 <h2>Demo</h2>
 
@@ -15,7 +15,46 @@ Php5, Apache
 <i class="glyphicon glyphicon-save"></i> GitHub</a> Source Code
 
 <h2>Install</h2>
-Put valid Shoutcast Server V1 or V2 ip and port in the inc/config.php file
+- Edit file inc/config.php (global config)<br>
+- Edit file inc/servers.php file (servers config)<br>
+
+<h2>Exemples</h2>
+<h3>For Shoutcast V1</h3>
+<pre>
+$servers = [
+    "Radio 1" => [
+        "ip" => "127.0.0.1",
+        "port" => 8000,
+        "sid" => null,
+        "type" => "mp3"
+    ],
+];
+</pre>
+<h3>For Shoutcast V2</h3>
+<pre>
+$servers = [
+    "Radio 1 (128 Kbs)" => [
+        "ip" => "127.0.0.1",
+        "port" => 8000,
+        "sid" => 1,
+        "type" => "mp3"
+    ],
+
+    "Radio 2 (256 Kbs)" => [
+        "ip" => "127.0.0.1",
+        "port" => 8000,
+        "sid" => 2,
+        "type" => "mp3"
+    ],
+
+    "Radio 3 (Ogg)" => [
+        "ip" => "127.0.0.1",
+        "port" => 8000,
+        "sid" => 3,
+        "type" => "ogg"
+    ],
+];
+</pre>
 
 Enjoy!
 
