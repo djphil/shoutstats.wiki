@@ -30,29 +30,33 @@ $servers = [
     ],
 ];
 </pre>
+
 <h3>For Shoutcast V2</h3>
-<pre>$servers = [
+<pre>
+$servers = [
     "Radio 1 (128 Kbs)" => [
-        "ip" => "127.0.0.1",
-        "port" => 8000,
-        "sid" => 1,
-        "type" => "mp3"
+        "ip"    => "127.0.0.1",
+        "port"  => 8000,
+        "sid"   => 1,
+        "type"  => "mp3"
     ],
 
     "Radio 2 (256 Kbs)" => [
-        "ip" => "127.0.0.1",
-        "port" => 8000,
-        "sid" => 2,
-        "type" => "mp3"
+        "ip"    => "127.0.0.1",
+        "port"  => 8000,
+        "sid"   => 2,
+        "type"  => "mp3"
     ],
 
     "Radio 3 (Ogg)" => [
-        "ip" => "127.0.0.1",
-        "port" => 8000,
-        "sid" => 3,
-        "type" => "ogg"
+        "ip"    => "127.0.0.1",
+        "port"  => 8000,
+        "sid"   => 3,
+        "type"  => "ogg"
     ],
-];</pre>
+];
+<:pre>
+
 Enjoy!
 
 <h2>License</h2>
