@@ -32,6 +32,7 @@ $servers = [
 </pre>
 
 <h3>For Shoutcast V2</h3>
+
 <pre>
 $servers = [
     "Radio 1 (128 Kbs)" => [
